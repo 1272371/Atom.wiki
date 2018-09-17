@@ -9,3 +9,18 @@ This application will follow a client-server model. The server will hold the act
 Here they will be able to select from 5 tabs on the left side menu: Dashboard, User Profile, Grade Book, Statistics and Settings. On the dashboard page the user will see a block showing information about the currently selected student, then another block with their marks, then another block to allow the user to select a new student. Underneath all this will be a graph plotting the prediction for the current student. 
 
 In the User profile the user will see more information regarding the student under consideration. In the Grade Book the user will be able to see the marks of students within a particular class. Under the Statistics tab the user will see graphical representations of the classes marks that they select etc. They will be able to change the settings for the app under the Settings tab.
+
+# Design
+ 
+## Login
+
+An attempt to mimic the look of the Sakai login
+
+## Homepage
+
+### Dashboard
+
+This page is designed in a block view format
+  
+* A block with basic information of the student  
+ 
