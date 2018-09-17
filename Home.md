@@ -23,4 +23,22 @@ An attempt to mimic the look of the Sakai login
 This page is designed in a block view format
   
 * A block with basic information of the student  
- 
+* A block with a student's latest marks
+* A block with a class list
+* A block with the predictor graph
+
+### User profile
+(going to be changed to be a direct link from the dashboard student info block)
+ This page is designed in a block view format
+
+this page contains more details on the student
+
+### grade book
+
+marks of students displayed in a spread sheet format
+
+### Statistics
+
+Visual representation of the class data(ie Pie charts, etc.)
+
+  
