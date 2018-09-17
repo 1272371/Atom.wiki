@@ -11,7 +11,9 @@ Here they will be able to select from 5 tabs on the left side menu: Dashboard, U
 In the User profile the user will see more information regarding the student under consideration. In the Grade Book the user will be able to see the marks of students within a particular class. Under the Statistics tab the user will see graphical representations of the classes marks that they select etc. They will be able to change the settings for the app under the Settings tab.
 
 # Design
- 
+
+ * There is only one type of user that will be using this application and thus there will be only one view
+
 ## Login
 
 An attempt to mimic the look of the Sakai login
