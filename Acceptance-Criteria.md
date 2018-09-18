@@ -1,6 +1,6 @@
 # Sprint 1
 
-## As a lecturer, I would like to have a user interface to access the web application so that I can decide if the current layout suits what was intended (Large)
+### As a lecturer, I would like to have a user interface to access the web application so that I can decide if the current layout suits what was intended (Large)
 
 Accepted if: 
 1. The UI has an interface where I can select a user from the class.
@@ -11,7 +11,7 @@ Accepted if:
 
 # Sprint 2
 
-## As a lecturer, I would like to be able to view my classes so that I can select the student to analyze (Large)
+### As a lecturer, I would like to be able to view my classes so that I can select the student to analyze (Large)
 
 Accepted if: 
 1) Should be able to see data on database through the web interface.
