@@ -35,9 +35,9 @@ This page is designed in a block view format
 
 this page contains more details on the student
 
-### grade book
+### Grade book
 
-marks of students displayed in a spread sheet format
+Marks of students displayed in a spread sheet format
 
 ### Statistics
 
