@@ -29,11 +29,6 @@ This page is designed in a block view format
 * A block with a class list
 * A block with the predictor graph
 
-### User profile
-(going to be changed to be a direct link from the dashboard student info block)
- This page is designed in a block view format
-
-this page contains more details on the student
 
 ### Grade book
 
