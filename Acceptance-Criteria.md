@@ -15,5 +15,4 @@ Accepted if:
 
 Accepted if: 
 1) Should be able to see data on database through the web interface.
-2) Should be able to select specific classes from database.
-3) Should be able to select student from specific class.
+2) Should be able to select student from specific class.
