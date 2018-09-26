@@ -15,4 +15,5 @@ Accepted if:
 
 Accepted if: 
 1) Should be able to see data on database through the web interface.
-2) Should be able to select student from specific class.
+2) Should be able to select student from the database and view the student's latest marks.
+3) There should be a few students and marks in the database (enough to see that the correct results are beign displayed in the dashboard)
