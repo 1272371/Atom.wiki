@@ -20,6 +20,10 @@ In the Grade Book the user will be able to see the marks of students within a pa
 
 On the Statistics page the user will see graphical representations of the classes marks that they select etc.
 
+# Flow Diagram
+
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/General%20Flow%20Diagram.png)
+
 # Design
 
  * There is only one type of user that will be using this application and thus there will be only one view
