@@ -24,6 +24,10 @@ On the Statistics page the user will see graphical representations of the classe
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/General%20Flow%20Diagram.png)
 
+# Activity Diagrams
+
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/Grade%20Book%20Activity%20Diagram.png)
+
 # Design
 
  * There is only one type of user that will be using this application and thus there will be only one view
