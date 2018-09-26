@@ -6,7 +6,7 @@ This is is a web based application allowing lecturers to view students in their 
 
 ![](https://github.com/1272371/Atom/blob/master/img/client-server.gif)
 
-This application will follow a client-server model. The server will hold the actual website and the code that links to the machine learning algorithm and the plotting tools. When the user opens the website they will be greeted by a login screen resembling the Wits Sakai system. We will be using restful API to connect theweb browser to the server. They will need to put in their username and password (should be linked to the Wits system so as to allow lecturers to use their Sakai login details). Once successfully logged in, they will be redirected to the dashboard. 
+This application will follow a client-server model. The server will hold the actual website and the code that links to the machine learning algorithm, the plotting tools and the database. When the user opens the website they will be greeted by a login screen resembling the Wits Sakai system. We will be using restful API to connect theweb browser to the server. They will need to put in their username and password (should be linked to the Wits system so as to allow lecturers to use their Sakai login details). Once successfully logged in, they will be redirected to the dashboard. 
 
 ![](https://github.com/1272371/Atom/blob/master/img/dashboard_snapshots/dashboard.png)
 
