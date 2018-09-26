@@ -11,7 +11,7 @@ Accepted if:
 
 # Sprint 2
 
-### As a lecturer, I would like to be able to view my classes so that I can select the student to analyze (Large)
+### As a lecturer, I would like to be able to view students and their marks (Large)
 
 Accepted if: 
 1) Should be able to see data on database through the web interface.
