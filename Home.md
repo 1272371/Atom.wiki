@@ -16,7 +16,7 @@ Here they will be able to select from 3 tabs on the left side menu: Dashboard, G
 
 In the Grade Book the user will be able to see the marks of students within a particular class. 
 
-https://github.com/1272371/Atom/blob/master/img/dashboard_snapshots/stats.png
+![](https://github.com/1272371/Atom/blob/master/img/dashboard_snapshots/stats.png)
 
 On the Statistics page the user will see graphical representations of the classes marks that they select etc.
 
