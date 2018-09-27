@@ -81,38 +81,48 @@ If the required details to view are not in the database then the user will not b
 ## Grade Book Page
 
 ### Description
+This is a page where the user will be able to view the class list and view other classes. They will also be bale to select students from here to load into the dashboard and view the predictor for that student.
 
 ### Trigger
+They come here by pressing the button on the sidebar on the Dashboard page or the Statistics page.
 
 ### Primary Actor
+The lecturer that is using the system.
 
 ### Stakeholders
+The developers who will monitor and update the system and who will maintain the database.
 
 ### Preconditions 
+The user needs to be logged in.
 
 ### Main Success Scenario
+They should see students from the relevant classes and be able to select the students.
 
 ### Exceptions
-
+If the required details to view are not in the database then the user will not be able to view anything.
 
 ## Statistics Book Page
 
 ### Description
+This is a page where the user will be able to view a visual representation of class data.
 
 ### Trigger
+They come here by pressing the button on the sidebar on the Dashboard page or the Grade Book page.
 
 ### Primary Actor
+The lecturer that is using the system.
 
 ### Stakeholders
+The developers who will monitor and update the system and who will maintain the database.
 
 ### Preconditions 
+The user needs to be logged in.
 
 ### Main Success Scenario
+The user should be able to see pie charts and possibly other graphs describing the statistics of the relevant class.
 
 ### Exceptions
-
-
-
+If the required details to view are not in the database then the user will not be able to view anything.
 
 # Design
 
