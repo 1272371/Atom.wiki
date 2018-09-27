@@ -30,6 +30,54 @@ On the Statistics page the user will see graphical representations of the classe
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Grade%20Book%20Activity%20Diagram.png)
 
+# Use Cases
+
+## Login Page
+
+### Description
+This is a page that the user will use to log into the system. Once the user enters the correct cre
+
+### Trigger
+The user enters a username and password in the relevant boxes on top of the screen.
+
+### Primary Actor
+The lecturer that is using the system.
+
+### Stakeholders
+The developers who will monitor and update the system and who will maintain the database.
+
+### Preconditions 
+The user must have an account on the system and must have internet access and a functioning browser (Mozilla Firefox or Google Chrome).
+
+### Main Success Scenario
+The user enters the correct login username and password and will then be redirected to the dashboard page.
+
+### Exceptions
+The user will not be able to log in.
+
+## Dashboard Page
+
+### Description
+This is the page where the user will be able to view the summary and details of a selected student. They will be able to see the student's name, their faculty and latest marks. There will also be a class list which can be viewed. At the bottom of the page we will have our predictor graph which will predict the students future marks.
+
+### Trigger
+Once the correct details have been entered in the login page they will be redirected here where they can view all the necessary details.
+
+### Primary Actor
+The lecturer that is using the system.
+
+### Stakeholders
+The developers who will monitor and update the system and who will maintain the database.
+
+### Preconditions 
+The user must have an account on the system and correctly enter these details in the login page. They  must have internet access and a functioning browser (Mozilla Firefox or Google Chrome).
+
+### Main Success Scenario
+The user will successfully be able to view the desired details.
+
+### Exceptions
+If the required details to view are not in the database then the user will not be able to view anything.
+
 # Design
 
  * There is only one type of user that will be using this application and thus there will be only one view
