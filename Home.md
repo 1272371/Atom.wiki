@@ -78,6 +78,42 @@ The user will successfully be able to view the desired details.
 ### Exceptions
 If the required details to view are not in the database then the user will not be able to view anything.
 
+## Grade Book Page
+
+### Description
+
+### Trigger
+
+### Primary Actor
+
+### Stakeholders
+
+### Preconditions 
+
+### Main Success Scenario
+
+### Exceptions
+
+
+## Statistics Book Page
+
+### Description
+
+### Trigger
+
+### Primary Actor
+
+### Stakeholders
+
+### Preconditions 
+
+### Main Success Scenario
+
+### Exceptions
+
+
+
+
 # Design
 
  * There is only one type of user that will be using this application and thus there will be only one view
