@@ -20,3 +20,10 @@ Accepted if:
 4) There should be a few students and marks in the database (enough to see that the correct results are begin displayed in the dashboard).
 5) Travis should be passing.
 6) Keep architecture and Design document updated with latest features.
+
+# Sprint 3
+
+### As a lecturer I would like to be able to view graphs of class statistics and I would like to upload a mark file which should import the marks into the database.
+
+Accepted if:
+1) A CSV file can be located by browsing and uploaded to the database.
