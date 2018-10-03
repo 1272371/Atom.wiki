@@ -24,5 +24,9 @@
 ## Date: 20 September 2018
 
 ### Notes:
+* Steve is content with our progress and agrees that the acceptance criteria for sprint 1 have been met and as such we can move to sprint 2. 
 
+* Steve has found that the algorithm that was initially meant to be integrated into the website was substandard and has decided to code it himself from the ground up. This means that there will be a delay in receiving the algorithm and integrating it into our website.
+
+* Steve wants us to change our focus to uploading new marks to the database. 
 
