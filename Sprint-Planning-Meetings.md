@@ -19,3 +19,10 @@
 9. Linked to Moodle as a plugin. Design as standalone and then move on to Moodle. (9)
 10. Code up machine learning algorithm. (10)
 
+# Sprint Planning Meeting 2
+
+## Date: 20 September 2018
+
+### Notes:
+
+
