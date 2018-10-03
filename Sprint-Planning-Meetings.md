@@ -33,3 +33,7 @@
 
 * If we have time during the next sprint then we will also be working on plotting the data in the database.
 
+# Sprint Planning Meeting 3
+
+## Date: TBA
+
