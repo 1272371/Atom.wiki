@@ -19,6 +19,8 @@
 9. Linked to Moodle as a plugin. Design as standalone and then move on to Moodle. (9)
 10. Code up machine learning algorithm. (10)
 
+* Sprint 1 is deemed large by the members of the group in terms of size.
+
 # Sprint Planning Meeting 2
 
 ## Date: 20 September 2018
@@ -29,11 +31,17 @@
 * Steve has found that the algorithm that was initially meant to be integrated into the website was substandard and has decided to code it himself from the ground up. This means that there will be a delay in receiving the algorithm and integrating it into our website.
 
 * Steve wants us to change our focus to uploading new marks to the database. 
+
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/upload_marks_idea.jpg)
 
 * If we have time during the next sprint then we will also be working on plotting the data in the database.
 
+* In terms of difficulty, Sprint 3 should be a large task to tackle.
+
 # Sprint Planning Meeting 3
 
 ## Date: TBA
+
+### Notes:
+
 
