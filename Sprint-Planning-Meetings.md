@@ -1,0 +1,21 @@
+# Sprint Planning Meeting 1 
+
+## Date: 8 August 2018
+
+### Notes:
+* Steve has the algorithm to predict students' future marks. He will be getting it for us ASAP.
+
+* We will need to code up a dummy algorithm in the meantime. This can use any programming language. We will integrate the algorithm with the website closer to the end of the process.
+
+* Sections for the code in Steve's mind:
+1. User views per class. Has spreadsheet with everyone in class. Highlight in red if certainty to fail is high. (1) (This number is the priority)
+2. % of people failed per class. (2)
+3. Get data from previous years. Compare previous year failed data.(3)
+4. Comparisons between courses. (6)
+5. Be able to plot different courses on same graph. (7)
+6. Take results and generate report (export to PDF or spreadsheet) (8)
+7. Need login system that is linked to wits login system. Would be nice if lecturer can only look at his course or his year. People in faculty/ head of school should be able to look at everything. (Depends on existing system) (4)
+8. Admin account.(5)
+9. Linked to Moodle as a plugin. Design as standalone and then move on to Moodle. (9)
+10. Code up machine learning algorithm. (10)
+
