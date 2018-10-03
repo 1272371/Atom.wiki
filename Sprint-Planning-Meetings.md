@@ -29,4 +29,7 @@
 * Steve has found that the algorithm that was initially meant to be integrated into the website was substandard and has decided to code it himself from the ground up. This means that there will be a delay in receiving the algorithm and integrating it into our website.
 
 * Steve wants us to change our focus to uploading new marks to the database. 
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/upload_marks_idea.jpg)
+
+* If we have time during the next sprint then we will also be working on plotting the data in the database.
 
