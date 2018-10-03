@@ -1,5 +1,18 @@
 # Sprint Retrospective Meeting 1
 
-## Date: 
+## Date: 20 September 2018
+
+### Notes:
+* We need to make sure that we are up to date with our documentation.
+
+* We need to report our issues to the group in our daily scrum meetings so that we can receive assistance from the other group members.
+
+* The first sprint was quite large as we were delayed due to the exploration of many choices of tools to use., We tried a few and they did not work so we used up a lot of time in that process.
+
+* We misunderstood the fact that Agile methodologies focus more on product as opposed to documentation and we understood it as "we don't need any documentation". This has caused us to lose marks during our Spring Evaluation Meeting and we need to fix this in future.
+
+# Sprint Retrospective Meeting 2
+
+## Date: TBA
 
 ### Notes:
