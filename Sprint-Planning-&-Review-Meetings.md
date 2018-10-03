@@ -21,7 +21,7 @@
 
 * Sprint 1 is deemed large by the members of the group in terms of size.
 
-# Sprint Planning Meeting 2
+# Sprint Planning & Review Meeting 2
 
 ## Date: 20 September 2018
 
