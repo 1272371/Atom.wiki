@@ -1,4 +1,4 @@
-- [X] # Sprint 1
+# - [X] Sprint 1
 
 ### As a lecturer, I would like to have a user interface to access the web application so that I can decide if the current layout suits what was intended (Large)
 
