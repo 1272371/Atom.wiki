@@ -3,7 +3,7 @@
 ### As a lecturer, I would like to have a user interface to access the web application so that I can decide if the current layout suits what was intended (Large)
 
 Accepted if: 
-1) The UI has an interface where I can select a user from the class - [ ]
+- [ ] 1) The UI has an interface where I can select a user from the class - [ ]
 2) This UI should be able to function on Google Chrome and Mozilla Firefox - [ ]
 3) Get coverage set up - [ ]
 4) Get Travis-CI set up and have it passing - [ ]
