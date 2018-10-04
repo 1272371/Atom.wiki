@@ -27,3 +27,6 @@ Accepted if:
 
 Accepted if:
 1) A CSV file can be located by browsing and uploaded to the database.
+2) Should be able to view students from specific classes.
+3) Should be able to view statistics regarding classes.
+4) The UI should be integrated with a copy of the live student database.
