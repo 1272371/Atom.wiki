@@ -1,4 +1,4 @@
-# - [X] Sprint 1
+# Sprint 1
 
 ### As a lecturer, I would like to have a user interface to access the web application so that I can decide if the current layout suits what was intended (Large)
 
@@ -9,7 +9,7 @@ Accepted if:
 - [X] 4) Get Travis-CI set up and have it passing
 - [X] 5) Have a architecture and design document on the Github Wiki
 
-- [X] # Sprint 2 
+# Sprint 2 
 
 ### As a lecturer, I would like to be able to view students and their marks (Medium)
 
@@ -21,7 +21,7 @@ Accepted if:
 - [X] 5) Travis should be passing
 - [X] 6) Keep architecture and Design document updated with latest features 
 
-- [ ] # Sprint 3
+# Sprint 3
 
 ### As a lecturer I would like to be able to view graphs of class statistics and I would like to upload a mark file which should import the marks into the database.
 
