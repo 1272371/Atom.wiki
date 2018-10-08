@@ -40,8 +40,15 @@
 
 # Sprint Planning Meeting 3
 
-## Date: TBA
+## Date: 8 October 2018
 
 ### Notes:
 
+What Steve wants us to focus on:
 
+* Display class a year
+* Create dashboard to redirect on first opening of app
+* In statistic show all results for previous years ; remove the year selector 
+* When user click on more info, popup of student info card same as dashboard one
+* Change text of more info on grade book to view person
+* Add question mark to display format of csv file
