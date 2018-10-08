@@ -13,6 +13,12 @@
 
 # Sprint Retrospective Meeting 2
 
-## Date: TBA
+## Date: 8 October 2018
 
 ### Notes:
+
+* We need to help with uploading of csv data to site
+
+* We will leave the integration of our website with AJAX to a later stage as it is not essential
+
+* We were a little rushed because this sprint was very quick
