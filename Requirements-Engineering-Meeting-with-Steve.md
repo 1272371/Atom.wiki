@@ -4,7 +4,7 @@
 
 * Has document algorithm. We will need to code up. Any programming language. Keep closer to the end.
 
-* User Storires 
+User Stories:
 
 1. User views per class. Has spreadsheet with everyone in class. Highlight in red if certainty to fail is high. (1)
 2. % of people failed per class. (2)
