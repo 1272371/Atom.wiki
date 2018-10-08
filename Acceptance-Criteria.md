@@ -8,6 +8,7 @@ Accepted if:
 - [X] 3) Get coverage set up 
 - [X] 4) Get Travis-CI set up and have it passing
 - [X] 5) Have a architecture and design document on the Github Wiki
+- [ ] 6) If you don't select a student, then error will occur (fail)
 
 # Sprint 2 
 
@@ -20,6 +21,7 @@ Accepted if:
 - [X] 4) There should be a few students and marks in the database (enough to see that the correct results are begin displayed in the dashboard) 
 - [X] 5) Travis should be passing
 - [X] 6) Keep architecture and Design document updated with latest features 
+- [ ] 7) If incorrect data being shown (fail)
 
 # Sprint 3
 
@@ -28,5 +30,9 @@ Accepted if:
 Accepted if:
 - [ ] 1) A CSV file can be located by browsing and uploaded to the database 
 - [X] 2) Should be able to view students from specific classes 
-- [ ] 3) Should be able to view statistics regarding classes 
+- [X] 3) Should be able to view statistics regarding classes 
 - [X] 4) The UI should be integrated with a copy of the live student database 
+- [ ] 5) The class selector should correctly filter the data by class
+- [ ] 6) The date selector should correctly filter data by date
+- [ ] 7) If the incorrect graphs are being generated (fail)
+- [ ] 8) If the uploaded csv file data is incorrectly formatted (fail)
