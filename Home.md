@@ -13,9 +13,9 @@ There is a feature which allows the user to upload a CSV file to the website and
 * Maintainable 
 * Easy to update layers separately
 
-# System Requirements
+# User System Requirements
 
-* Working device which has an active internet connection and a working browser
+* Working device which has an active internet connection and a working browser (Google Chrome or Mozilla Firefox)
 * Sufficient RAM to be able to process the data (Minimum of 2Gb)
 
 ![](https://github.com/1272371/Atom/blob/master/img/dashboard_snapshots/dashboard.png)
