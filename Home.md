@@ -13,6 +13,11 @@ There is a feature which allows the user to upload a CSV file to the website and
 * Maintainable 
 * Easy to update layers separately
 
+# System Requirements
+
+* Working device which has an active internet connection and a working browser
+* Sufficient RAM to be able to process the data (Minimum of 2Gb)
+
 ![](https://github.com/1272371/Atom/blob/master/img/dashboard_snapshots/dashboard.png)
 
 Here they will be able to select from 3 tabs on the left side menu: Dashboard, Grade Book, Statistics. On the dashboard page the user will see a block showing information about the currently selected student, then another block with their marks, then another block to allow the user to select a new student (Need to fix). Underneath all this will be a graph plotting the prediction for the current student. 
