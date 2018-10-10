@@ -28,11 +28,19 @@ Accepted if:
 ### As a lecturer I would like to be able to view graphs of class statistics and I would like to upload a mark file which should import the marks into the database.
 
 Accepted if:
-- [ ] 1) A CSV file can be located by browsing and uploaded to the database 
+- [X] 1) A CSV file can be located by browsing and uploaded to the database 
 - [X] 2) Should be able to view students from specific classes 
 - [X] 3) Should be able to view statistics regarding classes 
 - [X] 4) The UI should be integrated with a copy of the live student database 
-- [ ] 5) The class selector should correctly filter the data by class
-- [ ] 6) The date selector should correctly filter data by date
+- [X] 5) The class selector should correctly filter the data by class
+- [X] 6) The date selector should correctly filter data by date
 - [ ] 7) If the incorrect graphs are being generated (fail)
 - [ ] 8) If the uploaded csv file data is incorrectly formatted (fail)
+
+# Sprint 4
+
+### As a lecturer I would like to be able to view graphs of students performance and their predictions for each of their marks.
+
+Accepted if:
+- [ ] 1) The user should be able to view the student's marks graphically in graphs
+- [ ] 2) The user should be able to view the (dummy) prediction of the student's performance
