@@ -2,6 +2,10 @@
 
 This is is a web based application allowing lecturers to view students in their classes, view their respective marks and run a prediction algorithm to tell whether the student is at risk of failure so that systems can be put in place to prevent said student from failing. 
 
+#Architecture
+
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/RISK%20%20Architecture.png)
+
 ## Architecture description
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Lecturer.png)
