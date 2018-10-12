@@ -21,6 +21,10 @@ There is a feature which allows the user to upload a CSV file to the website and
 * Maintainable 
 * Easy to update layers separately
 
+# Sequence Diagram
+
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/upload%20seq%20diag.png)
+
 # User System Requirements
 
 * Working device which has an active internet connection and a working browser (Google Chrome or Mozilla Firefox)
