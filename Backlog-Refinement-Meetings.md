@@ -9,6 +9,12 @@
 
 # Backlog Refinement Meeting 2
 
-## Date: TBA
+## Date: 8 October 2018
 
 ### Notes:
+
+* User Stories: 
+1) As a lecturer, I would like to be able to browse my computer to upload a file with the latest marks for a class. 
+2) As a lecturer, I would like to be able to view the statistics of the classes in the database visually.
+3) As a lecturer I would like to access a home dashboard interface once I have logged in to the system so that I can use the system.
+4) As a lecturer I would like to view the current year and class that I have selected so that I know which classes and years I am currently viewing.
