@@ -121,6 +121,52 @@ They should see students from the relevant classes and be able to select the stu
 ### Exceptions
 If the required details to view are not in the database then the user will not be able to view anything.
 
+## Statistics Page
+
+### Description
+This is a page where the user will be able to view a visual representation of class data.
+
+### Trigger
+They come here by pressing the button on the sidebar on the Dashboard page or the Grade Book page.
+
+### Primary Actor
+The lecturer that is using the system.
+
+### Stakeholders
+The developers who will monitor and update the system and who will maintain the database.
+
+### Preconditions 
+The user needs to be logged in.
+
+### Main Success Scenario
+The user should be able to see pie charts and possibly other graphs describing the statistics of the relevant class.
+
+### Exceptions
+If the required details to view are not in the database then the user will not be able to view anything.
+
+## Upload Page
+
+### Description
+This is a page where the user will be able to upload marks to the system.
+
+### Trigger
+They come here by pressing the button on the sidebar on the Dashboard, Statistics on Grade Book page.
+
+### Primary Actor
+The lecturer that is using the system.
+
+### Stakeholders
+The developers who will monitor and update the system and who will maintain the database.
+
+### Preconditions 
+The user needs to be logged in.
+
+### Main Success Scenario
+They should see students from the relevant classes and be able to select the students.
+
+### Exceptions
+If the required details to view are not in the database then the user will not be able to view anything.
+
 ## Statistics Book Page
 
 ### Description
@@ -144,7 +190,7 @@ The user should be able to see pie charts and possibly other graphs describing t
 ### Exceptions
 If the required details to view are not in the database then the user will not be able to view anything.
 
-# Design
+# Design Pages
 
  * There is only one type of user that will be using this application and thus there will be only one view
 
@@ -171,5 +217,9 @@ Marks of students displayed in a spread sheet format
 ### Statistics
 
 Visual representation of the class data(ie Pie charts, etc.)
+
+### Upload
+
+Allows lecturer to upload marks to the database
 
   
