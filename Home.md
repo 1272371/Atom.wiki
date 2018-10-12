@@ -28,7 +28,7 @@ There is a feature which allows the user to upload a CSV file to the website and
 
 ## Statistics
 
-https://github.com/1272371/Atom/blob/master/img/diagrams/statistics.png
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/statistics.png)
 
 # User System Requirements
 
