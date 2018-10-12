@@ -15,6 +15,25 @@
 
 * User Stories: 
 1) As a lecturer, I would like to be able to browse my computer to upload a file with the latest marks for a class. 
+
+Tasks: The user should press a button to upload a selected csv file.
+
 2) As a lecturer, I would like to be able to view the statistics of the classes in the database visually.
+
+Tasks:  
+* The user should be able to view items in the copy of the live version of the database
+* The user should be able to select a class
+* The user should be able to select a date
+* The user should be able to view graphs representing data for each class (1st year COMS classes)
+
 3) As a lecturer I would like to access a home dashboard interface once I have logged in to the system so that I can use the system.
+
+Tasks: 
+* There is a dashboard page that links to each of the other pages: home, grade book, statistics, uploading marks
+* This page should allow the user to log out of the system
+
 4) As a lecturer I would like to view the current year and class that I have selected so that I know which classes and years I am currently viewing.
+
+Tasks:
+* Once the user has selected a class, they should see the class name appear on screen
+* Once the user has selected a year, they should see the year appear on screen
