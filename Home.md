@@ -38,11 +38,11 @@ On the Statistics page the user will see graphical representations of the classe
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/database%20schema.jpeg)
 
-# Flow Diagram
+# Flow Diagram (With pictures from system for easy viewing)
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/General%20Flow%20Diagram.png)
 
-# Activity Diagrams
+# Activity Diagrams (With pictures from system for easy viewing)
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Grade%20Book%20Activity%20Diagram.png)
 
