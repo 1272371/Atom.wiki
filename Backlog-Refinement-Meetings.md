@@ -4,7 +4,9 @@
 
 ### Notes: 
 
-* User Stories
+* 
+
+#### User Stories
 1) As a developer, I would like to populate the database, so that users can access the data
 
 Tasks:
@@ -44,7 +46,7 @@ Tasks:
 
 ### Notes:
 
-* User Stories: 
+#### User Stories: 
 1) As a lecturer, I would like to be able to browse my computer to upload a file with the latest marks for a class. 
 
 Tasks: The user should press a button to upload a selected csv file.
