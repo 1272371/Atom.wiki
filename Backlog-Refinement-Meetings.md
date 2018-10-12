@@ -3,6 +3,37 @@
 ## Date: 20 September 2018
 
 ### Notes: 
+
+* User Stories
+1) As a developer, I would like to populate the database, so that users can access the data
+
+Tasks:
+* Create CSV with random names
+* Create CSV with random surnames
+* Create random name generator
+* Create user interface that uploads CSV
+* Upload database to Wit's lamp servers
+* Data uploaded assumes no one is repeating the course
+
+2) As a lecturer, I would like to easily interact with the database so that I can later on add marks to the system
+
+Tasks:
+* Test database locally on Xampp
+* Deploy to Wits servers
+* Write documentation to make collaborators understand the API
+
+3) As a ordinary lecturer, I would like to be able to view student marks
+
+Tasks:
+* Use a template dashboard and adapt it to our project
+* Change colour from purple to blue
+
+4) As a developer, I would like to integrate the dashboard with our database so that the user can view live data in the database 
+
+Tasks:
+* Populate database with a few datapoints
+* Allow user to view this data
+
 * The first sprint was quite large and we should choose less intense user stories to focus on in the coming sprint. We expended a lot of effort getting the back-end of the project up and running that we didn't manage to show much of a change in the front end.
 
 * We are at the stage where each group member can work on different aspects of the code in parallel so that is the approach we will be using moving forward so as to get more work done in the coming sprint.
