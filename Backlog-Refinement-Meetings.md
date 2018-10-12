@@ -4,8 +4,6 @@
 
 ### Notes: 
 
-* 
-
 #### User Stories
 1) As a developer, I would like to populate the database, so that users can access the data
 
