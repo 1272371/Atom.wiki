@@ -13,15 +13,21 @@ There is a feature which allows the user to upload a CSV file to the website and
 * Maintainable 
 * Easy to update layers separately
 
+# Architecture
+
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/RISK%20%20Architecture.png)
 
-## Activity Diagrams
+# Component Diagram
 
-### Dashboard
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/Risk%20Component%20Diagram.png)
+
+# Activity Diagrams
+
+## Dashboard
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Lecturer.png)
 
-### Upload
+## Upload
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/LatestUpload.png)
 
