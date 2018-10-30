@@ -75,14 +75,6 @@ On the upload page the user will be able to upload new marks to the database.
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/database%20schema.jpeg)
 
-# Flow Diagram (With pictures from system for easy viewing)
-
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/General%20Flow%20Diagram.png)
-
-# Activity Diagrams (With pictures from system for easy viewing)
-
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/Grade%20Book%20Activity%20Diagram.png)
-
 # Use Cases
 
 ## Login Page
