@@ -44,3 +44,10 @@ Accepted if:
 Accepted if:
 - [ ] 1) The user should be able to view the student's marks graphically in graphs
 - [ ] 2) The user should be able to view the (dummy) prediction of the student's performance
+
+# Sprint 5
+
+### As a lecturer I would like to log in using my Wits Staff number and password.
+
+- [ ] 1) The user should be able to log in using my Wits Staff number and password.
+- [ ] 2) There should be a warning if the wrong username or password is entered.
