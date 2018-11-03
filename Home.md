@@ -31,6 +31,10 @@ There is a feature which allows the user to upload a CSV file to the website and
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/LatestUpload.png)
 
+# Development View
+
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/Deployment.png)
+
 # Physical View
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Risk%20Physical%20View%20.png)
