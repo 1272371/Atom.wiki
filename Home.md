@@ -37,10 +37,14 @@ There is a feature which allows the user to upload a CSV file to the website and
 
 # Logical View
 
-## Upload 
+## System 
+
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/Logical%20View.png)
+
+### Upload 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/upload%20seq%20diag.png)
 
-## Statistics
+### Statistics
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/statistics.png)
 
