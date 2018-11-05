@@ -55,7 +55,7 @@ What Steve wants us to focus on:
 
 # Sprint Planning Meeting 4
 
-## Date: 8 October 2018
+## Date: 2 November 2018
 
 ### Notes:
 
