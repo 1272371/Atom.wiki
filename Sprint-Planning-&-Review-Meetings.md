@@ -52,3 +52,16 @@ What Steve wants us to focus on:
 * When user click on more info, popup of student info card same as dashboard one
 * Change text of more info on grade book to view person
 * Add question mark to display format of csv file
+
+# Sprint Planning Meeting 4
+
+## Date: 8 October 2018
+
+### Notes:
+
+* Happy with the new layout and one-application upgrade
+* Create Admin account to adjust database (add new users and assign them to courses)
+* Create and admin user type
+* Change text of more info to personal info
+* Integrate the system with LDAP so that a Wits lecturer can access the application using their own details
+* Add year filtering option to the report generation
