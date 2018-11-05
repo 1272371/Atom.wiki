@@ -18,7 +18,15 @@
 ### Notes:
 
 * We need to help with uploading of csv data to site
-
 * We will leave the integration of our website with AJAX to a later stage as it is not essential
-
 * We were a little rushed because this sprint was very quick
+
+# Sprint Retrospective Meeting 3
+
+## Date: 2 November 2018
+
+### Notes:
+
+* Need to get details from Steve on how to access LDAP
+* We need to refine and fix up our diagram views before the next review meeting
+* We need to also focus on exams
