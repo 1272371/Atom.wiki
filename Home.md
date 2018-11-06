@@ -55,6 +55,10 @@ There is a feature which allows the user to upload a CSV file to the website and
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/grade%20book%20activity.jpeg)
 
+## Report
+
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/report%20activity.jpeg)
+
 ## State Diagrams
 
 ### Login
