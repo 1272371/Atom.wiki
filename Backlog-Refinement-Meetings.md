@@ -68,3 +68,71 @@ Tasks:
 Tasks:
 * Once the user has selected a class, they should see the class name appear on screen
 * Once the user has selected a year, they should see the year appear on screen
+
+# Backlog Refinement Meeting 1
+
+## Date: 2 November 2018
+
+### Notes: 
+
+#### User Stories
+
+1) As a lecturer, I would like to access a home page where I will be able to see the latest marks that I have uploaded so that I can keep track of what marks are on the database at different times of using the application
+
+Tasks:
+*There should be a list of the latest uploaded marks
+*There should be some sort of graph so that the user can see this clearly
+
+2) As a lecturer I would like to be able to see a graph on the home page which will show me, graphically the number of people that have passes vs the number of people who failed and the class average in my previous mark upload
+
+Tasks:
+
+* Should be able to see graph representing pass to fail ratio on home page
+
+3) As a lecturer I would like to be able to click on a question mark button to see what the format of the CSV file will need to be so that I know what format my CSV file should be before I attempt to upload new marks
+
+Tasks:
+
+* Show "Use comma , separated csv file"
+* Have button which links to image that will show format required
+
+4) As a lecturer, I would like to be able to import data using drag and drop, so that the latest marks can be available in the system
+
+Tasks:
+
+* Create a mock up file in html
+* Check using fixed CSV
+* Check using CSV from file explorer
+* Make CSV editable
+* Be able to upload multiple CSVs
+* Make CSV tables collapsable
+* Integrate with Dashboard
+* Connect to database
+
+5) As a lecturer I would like to use the application as a single page web-app so that I don't need to work with page redirects and this will make the experience more immersive
+
+Tasks:
+
+* Use Ajax to get data from the database
+* Webpage should be on single page and controlled by angular js
+
+6) As a lecturer I would like to be able to click on a 'More Info' button on the grade book page to pop up a card with student information so that I can use these details to more wholly understand the performance of the student
+
+Tasks:
+
+* The pop up should work when the button is clicked
+* The details will be built-in until we receive real data from Steve
+
+7) As a lecturer I would like to be able to view graphs that will show the students marks for their various courses so that I can graphically see the student's various marks more easily than I would with numbers
+
+Tasks:
+
+* Should show correct marks
+* Should show correct averages
+
+8) As a lecturer, I would like to be able to generate reports on data so I can save them to my system and so it can be presented in lecturer evaluations
+
+Tasks:
+
+* User should be able to get a general PDF
+* User should be able to specify details for PDF: course, year and assessment
