@@ -65,7 +65,7 @@ There is a feature which allows the user to upload a CSV file to the website and
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/login%20state%20diagram.jpeg)
 
 ### Grade
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/login%20state%20diagram.jpeg)
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/grade%20state%20diagram.jpeg)
 
 # User System Requirements
 
