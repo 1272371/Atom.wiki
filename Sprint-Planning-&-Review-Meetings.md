@@ -65,3 +65,12 @@ What Steve wants us to focus on:
 * Change text of more info to personal info
 * Integrate the system with LDAP so that a Wits lecturer can access the application using their own details
 * Add year filtering option to the report generation
+
+# Sprint Planning Meeting 4
+
+## Date: 22 November 2018
+
+### Notes:
+
+* Remove dashboard page
+* Fix LDAP login
