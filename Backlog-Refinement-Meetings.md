@@ -69,7 +69,7 @@ Tasks:
 * Once the user has selected a class, they should see the class name appear on screen
 * Once the user has selected a year, they should see the year appear on screen
 
-# Backlog Refinement Meeting 1
+# Backlog Refinement Meeting 3
 
 ## Date: 2 November 2018
 
@@ -136,3 +136,18 @@ Tasks:
 
 * User should be able to get a general PDF
 * User should be able to specify details for PDF: course, year and assessment
+
+# Backlog Refinement Meeting 4
+
+## Date: 22 November 2018
+
+### Notes: 
+
+#### User Stories
+
+1) As a lecturer I would no longer like to see a dashboard, I would like to go directly to the home page so that I can use the application faster and the dashboard page is an unnecessary step.
+
+Tasks:
+
+* Remove dashboard page
+* Direct login to home page
