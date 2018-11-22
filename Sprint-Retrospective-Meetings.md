@@ -30,3 +30,12 @@
 * Need to get details from Steve on how to access LDAP
 * We need to refine and fix up our diagram views before the next review meeting
 * We need to also focus on exams
+
+# Sprint Retrospective Meeting 4
+
+## Date: 2 November 2018
+
+### Notes:
+
+* The LDAP was a struggle but it helped when we all met together to fix it
+* The exams have slowed down the burndown rate of this project
