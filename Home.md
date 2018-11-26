@@ -19,6 +19,8 @@ There is a feature which allows the user to upload a CSV file to the website and
 
 # Process View
 
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/general%20activity%20diagram.jpeg)
+
 ## Dashboard
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Lecturer.png)
@@ -56,7 +58,9 @@ There is a feature which allows the user to upload a CSV file to the website and
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Logical%20View.png)
 
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/general%20activity%20diagram.jpeg)
+# Database Schema
+
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/database%20schema.jpeg)
 
 ## State Diagrams
 
@@ -90,6 +94,8 @@ On the Statistics page the user will see graphical representations of the classe
 On the upload page the user will be able to upload new marks to the database.
 
 # Database Schema
+
+## Class Diagram
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/database%20schema.jpeg)
 
