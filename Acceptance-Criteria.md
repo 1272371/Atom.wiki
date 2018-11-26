@@ -3,10 +3,21 @@
 ### As a lecturer, I would like to have a user interface to access the web application so that I can decide if the current layout suits what was intended (Large)
 
 Accepted if: 
+UI
+
 - [X] 1) The UI has an interface where I can select a user from the class
 - [X] 2) This UI should be able to function on Google Chrome and Mozilla Firefox 
+
+Code Coverage
+
 - [X] 3) Get coverage set up 
+
+Test Driven Development
+
 - [X] 4) Get Travis-CI set up and have it passing
+
+Documentation
+
 - [X] 5) Have a architecture and design document on the Github Wiki
 - [ ] 6) If you don't select a student, then error will occur (fail)
 
@@ -21,11 +32,17 @@ UI
 Grade
 - [X] 3) Should be able to select student from the database and view the student's latest marks 
 - [X] 4) There should be a few students and marks in the database (enough to see that the correct results are begin displayed in the dashboard) 
+
 Test Driven Development
+
 - [X] 5) Travis should be passing
+
 Code Coverage 
-- [ ] 7) CodeCov should be working > 50%
+
+- [X] 7) CodeCov should be working > 50%
+
 Documentation
+
 - [X] 8) Keep architecture and Design document updated with latest features 
 - [ ] 9) If incorrect data being shown (fail)
 
@@ -36,11 +53,17 @@ Documentation
 Accepted if:
 Upload
 - [X] 1) A CSV file can be located by browsing and uploaded to the database 
+
 Grade
+
 - [X] 2) Should be able to view students from specific classes 
+
 Statistics
+
 - [X] 3) Should be able to view statistics regarding classes 
+
 Grade
+
 - [X] 4) The UI should be integrated with a copy of the live student database 
 - [X] 5) The class selector should correctly filter the data by class
 - [X] 6) The date selector should correctly filter data by date
@@ -49,10 +72,15 @@ Upload
 - [ ] 8) If the uploaded csv file data is incorrectly formatted (fail)
 
 Test Driven Development
+
 - [X] 9) Travis should be passing
+
 Code Coverage 
+
 - [X] 10) CodeCov should be working > 70%
+
 Documentation
+
 - [X] 11) Keep architecture and Design document updated with latest features 
 
 # Sprint 4
@@ -84,8 +112,13 @@ Admin Page
 - [ ] 5) Should be able to click a button to assign the lecturer to their respective classes
 
 Test Driven Development
+
 - [X] 6) Travis should be passing
+
 Code Coverage 
+
 - [X] 7) CodeCov should be working > 95%
+
 Documentation
+
 - [X] 8) Keep architecture and Design document updated with latest features 
