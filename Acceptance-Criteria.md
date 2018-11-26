@@ -74,11 +74,11 @@ Documentation
 ### As a lecturer I would like to log in using my Wits Staff number and password.
 
 Login
-- [ ] 1) The user should be able to log in using my Wits Staff number and password.
-- [ ] 2) There should be a warning if the wrong username or password is entered.
+- [X] 1) The user should be able to log in using my Wits Staff number and password.
+- [X] 2) There should be a warning if the wrong username or password is entered.
 Admin Page
-- [ ] 3) Should be able to see lecturers that haven't been assigned to a class yet.
-- [ ] 4) Should be able to select classes to assign to a lecturer 
+- [X] 3) Should be able to see lecturers that haven't been assigned to a class yet.
+- [X] 4) Should be able to select classes to assign to a lecturer 
 - [ ] 5) Should be able to click a button to assign the lecturer to their respective classes
 Test Driven Development
 - [X] 6) Travis should be passing
