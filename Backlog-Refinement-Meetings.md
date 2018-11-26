@@ -151,3 +151,32 @@ Tasks:
 
 * Remove dashboard page
 * Direct login to home page
+
+2) As a lecturer I would like to integrate the app with LDAP so that I can login with my Wits credentials 
+
+Tasks:
+
+* Allow staff member to login with Wits credentials
+* When a new user signs in, they should be added to the database
+
+3) As a lecturer I would like to be able to access an admin page which allows me to link myself or other lecturers to particular courses that I/they teach so that I can keep the database updated with the latest teaching details
+
+Tasks:
+
+* Create admin page
+* Have a card which shows the lecturers in the database that are not assigned to a specific class
+* Have a card which shows available classes that the lecturer can be assigned to
+* Have button which will add these assignments to the database
+
+4) As a lecturer I would like to be able to view graphs for all previous years on the statistics page so that I can more easily compare the performance of classes through the years
+
+Tasks:
+
+* Access the JSON data for multiple years
+* Display these data points in Chartist data graphs
+
+5) As a lecturer, I would like to be able to get % failure per class shown on the graph so that I can get an idea of how well a class is doing numerically
+
+Tasks:
+
+* Enable Chartist to show the % on that specific section of the graph
