@@ -23,9 +23,21 @@ There is a feature which allows the user to upload a CSV file to the website and
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Lecturer.png)
 
-## Upload
+### Upload 
 
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/LatestUpload.png)
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/upload%20activity.jpeg)
+
+### Statistics
+
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/statistics%20activity.jpeg)
+
+## Grade Book
+
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/grade%20book%20activity.jpeg)
+
+## Report
+
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/report%20activity.jpeg)
 
 # Development View
 ## Package Diagram
@@ -45,22 +57,6 @@ There is a feature which allows the user to upload a CSV file to the website and
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Logical%20View.png)
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/general%20activity%20diagram.jpeg)
-
-### Upload 
-
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/upload%20activity.jpeg)
-
-### Statistics
-
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/statistics%20activity.jpeg)
-
-## Grade Book
-
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/grade%20book%20activity.jpeg)
-
-## Report
-
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/report%20activity.jpeg)
 
 ## State Diagrams
 
