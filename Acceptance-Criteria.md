@@ -47,6 +47,7 @@ Grade
 - [ ] 7) If the incorrect graphs are being generated (fail)
 Upload
 - [ ] 8) If the uploaded csv file data is incorrectly formatted (fail)
+
 Test Driven Development
 - [X] 9) Travis should be passing
 Code Coverage 
@@ -62,6 +63,7 @@ Accepted if:
 Grades
 - [X] 1) The user should be able to view the student's marks graphically in graphs
 - [X] 2) The user should be able to view the (dummy) prediction of the student's performance
+
 Test Driven Development
 - [X] 3) Travis should be passing
 Code Coverage 
@@ -80,6 +82,7 @@ Admin Page
 - [X] 3) Should be able to see lecturers that haven't been assigned to a class yet.
 - [X] 4) Should be able to select classes to assign to a lecturer 
 - [ ] 5) Should be able to click a button to assign the lecturer to their respective classes
+
 Test Driven Development
 - [X] 6) Travis should be passing
 Code Coverage 
