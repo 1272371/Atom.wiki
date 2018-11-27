@@ -21,9 +21,9 @@ There is a feature which allows the user to upload a CSV file to the website and
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/general%20activity%20diagram.jpeg)
 
-## Dashboard
+## Activity Diagrams
 
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/Lecturer.png)
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/Logical%20View.png)
 
 ### Upload 
 
@@ -58,11 +58,7 @@ There is a feature which allows the user to upload a CSV file to the website and
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Communication%20Diagram.png)
 
-## System 
-
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/Logical%20View.png)
-
-## Database Schema
+## Database Schema (For Classes)
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/database%20schema.jpeg)
 
