@@ -74,3 +74,5 @@ What Steve wants us to focus on:
 
 * Remove dashboard page
 * Fix LDAP login
+
+UPDATE: We went to speak to Richard about LDAP for staff members and he said that there may be an error in the staff member settings and that is why it is not allowing staff members to log in. It works for students but it is out of our control whether that can be fixed, so we cannot do anything about that.
