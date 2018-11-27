@@ -26,20 +26,17 @@ There is a feature which allows the user to upload a CSV file to the website and
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Logical%20View.png)
 
 ### Upload 
-
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/upload%20activity.jpeg)
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/Activity%20Diagrams/Activity%20Diagram%20for%20Upload%20Marks.png)
 
 ### Statistics
-
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/statistics%20activity.jpeg)
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/Activity%20Diagrams/Activity%20Diagram%20for%20Statistics.png)
 
 ## Grade Book
-
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/grade%20book%20activity.jpeg)
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/Activity%20Diagrams/Activity%20Diagram%20for%20Grade%20Book.png)
 
 ## Report
 
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/report%20activity.jpeg)
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/Activity%20Diagrams/Activity%20Diagram%20for%20Report.png)
 
 # Development View
 
