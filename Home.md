@@ -67,8 +67,10 @@ There is a feature which allows the user to upload a CSV file to the website and
 ### Login
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/login%20state%20diagram.jpeg)
 
-### Grade
-![](https://github.com/1272371/Atom/blob/master/img/diagrams/grade%20state%20diagram.jpeg)
+### Machine Diagram for Student Status (Prediction)
+
+![](https://github.com/1272371/Atom/blob/master/img/diagrams/Student%20%20State%20Diagram.png)
+
 
 # User System Requirements
 
