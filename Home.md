@@ -42,6 +42,7 @@ There is a feature which allows the user to upload a CSV file to the website and
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/report%20activity.jpeg)
 
 # Development View
+
 ## Package Diagram
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Package%20Diagram.png)
 
@@ -49,6 +50,8 @@ There is a feature which allows the user to upload a CSV file to the website and
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Risk%20Component%20Diagram.png)
 
 # Physical View
+
+## Deployment Diagram
 
 ![](https://github.com/1272371/Atom/blob/master/img/diagrams/Deployment.png)
 
